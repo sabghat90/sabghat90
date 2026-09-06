@@ -9,7 +9,7 @@
   </h1>
 
   <p align="center">
-    <strong>Full-Stack Software Engineer • .NET & Python Architect • AI / Machine Learning Researcher</strong>
+    <strong>Enterprise Software Engineer • .NET 10 & Python Architect • AI / Machine Learning Researcher</strong>
   </p>
 
   <p align="center">
@@ -29,12 +29,13 @@
 
 I am a **Software Engineer**, **AI/ML Researcher**, and **Teaching Assistant / Lab Instructor** at **COMSATS University Islamabad**, currently pursuing my **Master of Science in Computer Science (MS CS)**.
 
-My focus lies at the intersection of **enterprise distributed systems** and **applied artificial intelligence**. I specialize in engineering scalable backends, clean architectures, and modern web applications with **C# / .NET 10**, **ASP.NET Core**, **Python / Django**, and **Blazor**, coupled with cutting-edge **RAG (Retrieval-Augmented Generation)**, **Deep Learning**, and **Data Analytics**.
+My focus lies in architecting high-throughput, enterprise-grade distributed software systems and applied AI solutions. I specialize in building scalable web platforms, desktop suites, cross-platform mobile apps, and robust backends using **C# / .NET 10**, **ASP.NET Core**, **Avalonia UI**, **Blazor Server**, and **Python / Django**, seamlessly integrated with **Retrieval-Augmented Generation (RAG)**, **Deep Learning**, and **Predictive Analytics**.
 
 - 🎓 **Education:** MS in Computer Science @ COMSATS University Islamabad
-- 🏛️ **Architecture Focus:** Clean Architecture, Domain-Driven Design (DDD), CQRS (MediatR), RESTful APIs & Microservices
-- 🤖 **AI & Research:** LLM RAG pipelines (Google Gemini), Deep Learning, Predictive Modeling, and Sensory Data Analytics
-- 💼 **Teaching & Mentorship:** Mentoring undergraduate engineers in Computer Science labs and software engineering practices
+- 🏛️ **Architecture & Design:** Clean Architecture, Domain-Driven Design (DDD), CQRS (MediatR), Microservices & RESTful APIs
+- 🛒 **Enterprise Systems:** High-throughput Point of Sale (POS), multi-branch inventory orchestration, cash register till shift governance, and financial ledgers
+- 🤖 **AI & Research:** LLM RAG pipelines (Google Gemini), Deep Learning, Predictive ML Modeling, and Sensory Data Analytics
+- 💼 **Teaching & Mentorship:** Mentoring undergraduate engineers in Computer Science labs and software engineering principles
 - 🌐 **Live Platform:** Check out my personal architecture showcase & AI assistant at [sabghat.me](https://sabghat.me)
 - 📫 **Contact:** Reach me directly at [`sabghat90@outlook.com`](mailto:sabghat90@outlook.com)
 
@@ -60,6 +61,129 @@ My focus lies at the intersection of **enterprise distributed systems** and **ap
 
 ---
 
+### 🚀 Latest & Featured Projects
+
+<table>
+  <thead>
+    <tr>
+      <th width="35%">Project</th>
+      <th width="45%">Description & Highlights</th>
+      <th width="20%">Key Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <b>🛒 <a href="https://github.com/sabghat90/POS.MultiBranch">POS.MultiBranch</a></b><br/>
+        <sub>Enterprise Multi-Branch Retail & POS Platform</sub>
+      </td>
+      <td>
+        A comprehensive enterprise multi-store retail ecosystem unifying high-throughput point-of-sale cash registers, till shift governance, cross-branch stock transfers, automated audit ledgers, and <b>cross-platform mobile portals (Android & iOS)</b> for suppliers and customers with pure C# vector PDF invoice generation.
+      </td>
+      <td>
+        <code>.NET 10</code> <code>C# 14</code><br/>
+        <code>Avalonia UI</code><br/>
+        <code>Blazor Server</code><br/>
+        <code>CQRS / MediatR</code><br/>
+        <code>SQL Server</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>⚡ <a href="https://github.com/sabghat90/POS-OfflineSSSC">POS-OfflineSSSC</a></b><br/>
+        <sub>100% Offline-First POS & Counter Terminal</sub>
+      </td>
+      <td>
+        High-performance single-store single-counter POS engineered for supermarkets, grocery marts, and wholesale distributors requiring sub-second barcode scanning, zero cloud dependency, keyboard-first cashier workflows, park/recall carts, weighing scale barcodes, and thermal/A4 tax invoicing.
+      </td>
+      <td>
+        <code>.NET 10</code> <code>WinForms</code><br/>
+        <code>Clean Architecture</code><br/>
+        <code>CQRS (MediatR)</code><br/>
+        <code>SQLite</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>🏛️ <a href="https://github.com/sabghat90/Portfolio">Portfolio & Architecture Platform</a></b><br/>
+        <sub>Full-Stack Platform & AI Assistant (<a href="https://sabghat.me">sabghat.me</a>)</sub>
+      </td>
+      <td>
+        Production-grade engineering platform demonstrating enterprise Clean Architecture, Domain-Driven Design (DDD), MediatR CQRS, and an embedded <b>Google Gemini RAG AI assistant</b>. 100% test coverage (124 automated tests), zero-trust security, and automated CI/CD deployment to Microsoft Azure.
+      </td>
+      <td>
+        <code>.NET 10</code> <code>Blazor</code><br/>
+        <code>PostgreSQL 16</code><br/>
+        <code>Redis 7</code><br/>
+        <code>Gemini RAG</code><br/>
+        <code>Azure App Service</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>📊 <a href="https://github.com/sabghat90/ledger">ledger</a></b><br/>
+        <sub>Enterprise Financial Accounts & Ledger Engine</sub>
+      </td>
+      <td>
+        A robust financial transaction and double-entry bookkeeping management system facilitating automated tracking of orders, party accounts, agents, running balances, and transactional audit trails with high data integrity.
+      </td>
+      <td>
+        <code>Python</code><br/>
+        <code>Django</code><br/>
+        <code>PostgreSQL</code><br/>
+        <code>REST APIs</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>🔒 <a href="https://github.com/sabghat90/SMS">SMS (Secure Messaging System)</a></b><br/>
+        <sub>Multi-User Cryptographic Network Application</sub>
+      </td>
+      <td>
+        Secure network messaging platform integrating end-to-end symmetric & asymmetric cryptography, message integrity verification, digital signatures, and multi-user client-server communications over sockets.
+      </td>
+      <td>
+        <code>Python</code><br/>
+        <code>Cryptography</code><br/>
+        <code>Socket Networking</code><br/>
+        <code>Information Security</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>🏢 <a href="https://github.com/sabghat90/ERMS">Employee Rewards Management (ERMS)</a></b><br/>
+        <sub>Payroll, Attendance & Performance Platform</sub>
+      </td>
+      <td>
+        Comprehensive business management system for tracking employee attendance, calculating incentive reward points, automating monthly salary slip generation, and exporting comprehensive financial reports.
+      </td>
+      <td>
+        <code>Python</code><br/>
+        <code>Django</code><br/>
+        <code>MySQL / SQLite</code><br/>
+        <code>Bootstrap</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>📈 <a href="https://github.com/sabghat90/Score-Prediction">Score Prediction & ML Models</a></b><br/>
+        <sub>Predictive Machine Learning & Data Analytics</sub>
+      </td>
+      <td>
+        Supervised machine learning algorithms for academic forecasting, regression analysis, feature engineering, and exploratory data analysis using statistical and sensory datasets.
+      </td>
+      <td>
+        <code>Python</code><br/>
+        <code>Scikit-Learn</code><br/>
+        <code>Pandas</code><br/>
+        <code>NumPy / SciPy</code>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
 ### 💻 Tech Stack & Toolkit
 
 #### 🚀 Languages
@@ -70,10 +194,12 @@ My focus lies at the intersection of **enterprise distributed systems** and **ap
 ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-%23005C84.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
-#### ⚙️ Backend, Frameworks & Architecture
+#### ⚙️ Backend, Desktop & Frameworks
 ![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Blazor](https://img.shields.io/badge/Blazor%20Server-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![Avalonia UI](https://img.shields.io/badge/Avalonia%20UI-8B5CF6?style=for-the-badge&logo=avalonia&logoColor=white)
+![Windows Forms](https://img.shields.io/badge/Windows%20Forms-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![DjangoREST](https://img.shields.io/badge/DJANGO--REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -87,10 +213,11 @@ My focus lies at the intersection of **enterprise distributed systems** and **ap
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
 #### 🗄️ Databases & Caching
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
 
@@ -101,18 +228,6 @@ My focus lies at the intersection of **enterprise distributed systems** and **ap
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-### 🔥 Featured Projects & Architecture Highlights
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| 🏛️ **[Portfolio & Architecture Platform](https://github.com/sabghat90/Portfolio)** | Production-grade full-stack platform featuring Clean Architecture, MediatR CQRS, Blazor Server, Gemini RAG, and Azure CI/CD. | `.NET 10` `Blazor` `PostgreSQL` `Redis` `Gemini AI` |
-| 📊 **[Ledger Management System](https://github.com/sabghat90/ledger)** | Comprehensive financial transaction tracking engine, managing ledger accounts, orders, and agents with high reliability. | `Python` `Django` `PostgreSQL` `REST APIs` |
-| 🏢 **[Employee Rewards Management (ERMS)](https://github.com/sabghat90/ERMS)** | Performance evaluation, automated salary slip generator, attendance tracking, and reporting system for enterprises. | `Python` `Django` `SQLite/MySQL` `Bootstrap` |
-| 🔒 **[Secure Messaging System (SMS)](https://github.com/sabghat90/SMS)** | Multi-user secure communications system integrating modern cryptographic protocols and network sockets. | `Python` `Cryptography` `Networking` `Security` |
-| 📈 **[Score Prediction & ML Models](https://github.com/sabghat90/Score-Prediction)** | Supervised machine learning algorithms designed for academic performance forecasting and data analytics. | `Python` `Scikit-Learn` `Pandas` `NumPy` |
 
 ---
 
