@@ -9,7 +9,7 @@
   </h1>
 
   <p align="center">
-    <strong>Enterprise Software Engineer • .NET 10 & Python Architect • AI / Machine Learning Researcher</strong>
+    <strong>Enterprise Software Engineer • .NET 10 & Python Architect • Linux / Wayland Desktop & AI/ML Developer</strong>
   </p>
 
   <p align="center">
@@ -34,7 +34,8 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
 - 🎓 **Education:** MS in Computer Science @ COMSATS University Islamabad
 - 🏛️ **Architecture & Design:** Clean Architecture, Domain-Driven Design (DDD), CQRS (MediatR), Microservices & RESTful APIs
 - 🛒 **Enterprise Systems:** High-throughput Point of Sale (POS), multi-branch inventory orchestration, cash register till shift governance, and financial ledgers
-- 🤖 **AI & Research:** LLM RAG pipelines (Google Gemini), Deep Learning, Predictive ML Modeling, and Sensory Data Analytics
+- 🐧 **Linux & Desktop Apps:** Suite of native Wayland Electron desktop clients published on the Snap Store with PipeWire screen sharing
+- 🤖 **AI & Research:** LLM RAG pipelines (Google Gemini), Computer Vision / OCR, Deep Learning, Predictive ML Modeling, and Sensory Data Analytics
 - 💼 **Teaching & Mentorship:** Mentoring undergraduate engineers in Computer Science labs and software engineering principles
 - 🌐 **Live Platform:** Check out my personal architecture showcase & AI assistant at [sabghat.me](https://sabghat.me)
 - 📫 **Contact:** Reach me directly at [`sabghat90@outlook.com`](mailto:sabghat90@outlook.com)
@@ -61,6 +62,54 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
 
 ---
 
+### 🐧 Wayland-Native Linux Desktop Apps (Snapcraft)
+
+A suite of lightweight, native Wayland Electron desktop clients built on `core24` + GNOME with `BaseWindow` / `WebContentsView` isolation and PipeWire screen sharing — orchestrated from **[`wayland-snaps`](https://github.com/sabghat90/wayland-snaps)** (reusable LXD builder, Snapcraft defaults, and app generator).
+
+<table>
+  <thead>
+    <tr>
+      <th width="32%">App / Repository</th>
+      <th width="46%">Description</th>
+      <th width="22%">Snap Store</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>🤖 <a href="https://github.com/sabghat90/ai-desk-wayland-linux">ai-desk-wayland</a></b></td>
+      <td>Lightweight Wayland desktop client for ChatGPT, Gemini, and Claude.</td>
+      <td><a href="https://snapcraft.io/ai-desk-wayland"><img src="https://snapcraft.io/ai-desk-wayland/badge.svg" alt="ai-desk-wayland" /></a></td>
+    </tr>
+    <tr>
+      <td><b>🐙 <a href="https://github.com/sabghat90/github-wayland-linux">github-wayland</a></b></td>
+      <td>Lightweight Wayland desktop client for GitHub with PRs, Issues &amp; Codespaces.</td>
+      <td><a href="https://snapcraft.io/github-wayland"><img src="https://snapcraft.io/github-wayland/badge.svg" alt="github-wayland" /></a></td>
+    </tr>
+    <tr>
+      <td><b>📬 <a href="https://github.com/sabghat90/google-workspace-wayland-linux">google-workspace-wayland</a></b></td>
+      <td>Unofficial Google Workspace client for Linux with Wayland/PipeWire support.</td>
+      <td><a href="https://snapcraft.io/google-workspace-wayland"><img src="https://snapcraft.io/google-workspace-wayland/badge.svg" alt="google-workspace-wayland" /></a></td>
+    </tr>
+    <tr>
+      <td><b>📄 <a href="https://github.com/sabghat90/office-wayland-linux">office-wayland</a></b></td>
+      <td>Unofficial Microsoft 365 (Office) desktop client for Linux on Wayland.</td>
+      <td><a href="https://snapcraft.io/office-wayland"><img src="https://snapcraft.io/office-wayland/badge.svg" alt="office-wayland" /></a></td>
+    </tr>
+    <tr>
+      <td><b>💬 <a href="https://github.com/sabghat90/teams-wayland-linux">teams-wayland</a></b></td>
+      <td>Microsoft Teams desktop client with native Wayland/PipeWire screen sharing.</td>
+      <td><a href="https://snapcraft.io/teams-wayland"><img src="https://snapcraft.io/teams-wayland/badge.svg" alt="teams-wayland" /></a></td>
+    </tr>
+    <tr>
+      <td><b>💚 <a href="https://github.com/sabghat90/whatsapp-wayland-linux">whatsapp-wayland</a></b></td>
+      <td>Unofficial WhatsApp desktop client for Linux with native Wayland support.</td>
+      <td><a href="https://snapcraft.io/whatsapp-wayland"><img src="https://snapcraft.io/whatsapp-wayland/badge.svg" alt="whatsapp-wayland" /></a></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
 ### 🚀 Latest & Featured Projects
 
 <table>
@@ -75,10 +124,10 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
     <tr>
       <td>
         <b>🛒 <a href="https://github.com/sabghat90/POS.MultiBranch">POS.MultiBranch</a></b><br/>
-        <sub>Enterprise Multi-Branch Retail & POS Platform</sub>
+        <sub>Enterprise Multi-Branch Retail &amp; POS Platform</sub>
       </td>
       <td>
-        A comprehensive enterprise multi-store retail ecosystem unifying high-throughput point-of-sale cash registers, till shift governance, cross-branch stock transfers, automated audit ledgers, and <b>cross-platform mobile portals (Android & iOS)</b> for suppliers and customers with pure C# vector PDF invoice generation.
+        A comprehensive enterprise multi-store retail ecosystem unifying high-throughput point-of-sale cash registers, till shift governance, cross-branch stock transfers, automated audit ledgers, and <b>cross-platform mobile portals (Android &amp; iOS)</b> for suppliers and customers with pure C# vector PDF invoice generation.
       </td>
       <td>
         <code>.NET 10</code> <code>C# 14</code><br/>
@@ -90,8 +139,8 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
     </tr>
     <tr>
       <td>
-        <b>⚡ <a href="https://github.com/sabghat90/POS-OfflineSSSC">POS-OfflineSSSC</a></b><br/>
-        <sub>100% Offline-First POS & Counter Terminal</sub>
+        <b>⚡ <a href="https://github.com/sabghat90/POS.OfflineSSSC">POS.OfflineSSSC</a></b><br/>
+        <sub>100% Offline-First POS &amp; Counter Terminal</sub>
       </td>
       <td>
         High-performance single-store single-counter POS engineered for supermarkets, grocery marts, and wholesale distributors requiring sub-second barcode scanning, zero cloud dependency, keyboard-first cashier workflows, park/recall carts, weighing scale barcodes, and thermal/A4 tax invoicing.
@@ -105,8 +154,8 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
     </tr>
     <tr>
       <td>
-        <b>🏛️ <a href="https://github.com/sabghat90/Portfolio">Portfolio & Architecture Platform</a></b><br/>
-        <sub>Full-Stack Platform & AI Assistant (<a href="https://sabghat.me">sabghat.me</a>)</sub>
+        <b>🏛️ <a href="https://github.com/sabghat90/Portfolio">Portfolio &amp; Architecture Platform</a></b><br/>
+        <sub>Full-Stack Platform &amp; AI Assistant (<a href="https://sabghat.me">sabghat.me</a>)</sub>
       </td>
       <td>
         Production-grade engineering platform demonstrating enterprise Clean Architecture, Domain-Driven Design (DDD), MediatR CQRS, and an embedded <b>Google Gemini RAG AI assistant</b>. 100% test coverage (124 automated tests), zero-trust security, and automated CI/CD deployment to Microsoft Azure.
@@ -121,8 +170,23 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
     </tr>
     <tr>
       <td>
+        <b>👁️ <a href="https://github.com/sabghat90/brainrot-detector">brainrot-detector</a></b><br/>
+        <sub>Computer Vision &amp; OCR Screen Reader</sub>
+      </td>
+      <td>
+        Passive, read-only computer-vision pipeline that monitors a live screen or video recording, tracks nameplates across frames, runs tiered OCR with Tesseract, and triggers alerts when target Prestige tiers are detected.
+      </td>
+      <td>
+        <code>Python</code><br/>
+        <code>OpenCV</code><br/>
+        <code>Tesseract OCR</code><br/>
+        <code>NumPy</code> <code>mss</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <b>📊 <a href="https://github.com/sabghat90/ledger">ledger</a></b><br/>
-        <sub>Enterprise Financial Accounts & Ledger Engine</sub>
+        <sub>Enterprise Financial Accounts &amp; Ledger Engine</sub>
       </td>
       <td>
         A robust financial transaction and double-entry bookkeeping management system facilitating automated tracking of orders, party accounts, agents, running balances, and transactional audit trails with high data integrity.
@@ -140,7 +204,7 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
         <sub>Multi-User Cryptographic Network Application</sub>
       </td>
       <td>
-        Secure network messaging platform integrating end-to-end symmetric & asymmetric cryptography, message integrity verification, digital signatures, and multi-user client-server communications over sockets.
+        Secure network messaging platform integrating end-to-end symmetric &amp; asymmetric cryptography, message integrity verification, digital signatures, and multi-user client-server communications over sockets.
       </td>
       <td>
         <code>Python</code><br/>
@@ -152,35 +216,40 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
     <tr>
       <td>
         <b>🏢 <a href="https://github.com/sabghat90/ERMS">Employee Rewards Management (ERMS)</a></b><br/>
-        <sub>Payroll, Attendance & Performance Platform</sub>
+        <sub>Android Payroll, Attendance &amp; Incentives App</sub>
       </td>
       <td>
-        Comprehensive business management system for tracking employee attendance, calculating incentive reward points, automating monthly salary slip generation, and exporting comprehensive financial reports.
+        Android application for tracking employee attendance, calculating incentive reward points, generating monthly salary slips, managing tasks/requests, and delivering push notifications.
       </td>
       <td>
-        <code>Python</code><br/>
-        <code>Django</code><br/>
-        <code>MySQL / SQLite</code><br/>
-        <code>Bootstrap</code>
+        <code>Kotlin</code><br/>
+        <code>Android</code><br/>
+        <code>Firebase</code><br/>
+        <code>Hilt</code> <code>MVVM</code>
       </td>
     </tr>
     <tr>
       <td>
-        <b>📈 <a href="https://github.com/sabghat90/Score-Prediction">Score Prediction & ML Models</a></b><br/>
-        <sub>Predictive Machine Learning & Data Analytics</sub>
+        <b>📈 <a href="https://github.com/sabghat90/Score-Prediction">Score Prediction &amp; ML Models</a></b><br/>
+        <sub>Predictive Machine Learning &amp; Data Analytics</sub>
       </td>
       <td>
-        Supervised machine learning algorithms for academic forecasting, regression analysis, feature engineering, and exploratory data analysis using statistical and sensory datasets.
+        Supervised machine learning algorithms for academic forecasting, regression analysis, feature engineering, and exploratory data analysis with a Flask interface.
       </td>
       <td>
         <code>Python</code><br/>
         <code>Scikit-Learn</code><br/>
-        <code>Pandas</code><br/>
-        <code>NumPy / SciPy</code>
+        <code>Flask</code><br/>
+        <code>Pandas / NumPy</code>
       </td>
     </tr>
   </tbody>
 </table>
+
+#### 📂 More Public Projects
+- **[`ExtraSensory_Dataset`](https://github.com/sabghat90/ExtraSensory_Dataset)** — Machine learning research notebooks for Human Activity Recognition (HAR) and EDA on mobile sensor data (`Jupyter Notebook`).
+- **[`Hundi`](https://github.com/sabghat90/Hundi)** — Android mobile application for managing informal money transfer ledgers and remittance settlements (`Kotlin`).
+- **[`CashAndCarry`](https://github.com/sabghat90/CashAndCarry)** — Android-based retail Point of Sale (POS) and inventory checkout application (`Java`).
 
 ---
 
@@ -191,7 +260,9 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
+![Bash](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-%23005C84.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
 #### ⚙️ Backend, Desktop & Frameworks
@@ -200,12 +271,14 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
 ![Blazor](https://img.shields.io/badge/Blazor%20Server-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
 ![Avalonia UI](https://img.shields.io/badge/Avalonia%20UI-8B5CF6?style=for-the-badge&logo=avalonia&logoColor=white)
 ![Windows Forms](https://img.shields.io/badge/Windows%20Forms-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![DjangoREST](https://img.shields.io/badge/DJANGO--REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 
 #### 🧠 AI, Machine Learning & Data Science
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini%20RAG-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
@@ -228,6 +301,8 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Snapcraft](https://img.shields.io/badge/Snapcraft-82BEA0?style=for-the-badge&logo=snapcraft&logoColor=white)
+![Wayland](https://img.shields.io/badge/Wayland-FFBC00?style=for-the-badge&logo=wayland&logoColor=black)
 
 ---
 
