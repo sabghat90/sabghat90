@@ -293,7 +293,7 @@ A suite of lightweight, native Wayland Electron desktop clients built on `core24
 ### 📊 GitHub Activity & Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sabghat90&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="Sabghat's GitHub Stats" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=sabghat90&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="Sabghat's GitHub Stats" height="175" />
   &nbsp;
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sabghat90&theme=tokyonight&hide_border=true" alt="Sabghat's Streak Stats" height="175" />
 </div>
@@ -301,9 +301,13 @@ A suite of lightweight, native Wayland Electron desktop clients built on `core24
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabghat90&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" height="165" />
-  &nbsp;
-  <img src="https://github-profile-trophy.vercel.app/?username=sabghat90&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sabghat90&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" height="165" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabghat90&theme=tokyo-night&hide_border=true" alt="Sabghat's Activity Graph" />
 </div>
 
 ---
