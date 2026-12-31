@@ -14,6 +14,8 @@
 
   <p align="center">
     <a href="https://sabghat.me"><img src="https://img.shields.io/badge/Portfolio-sabghat.me-6366f1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://sabghat.me/blog/"><img src="https://img.shields.io/badge/Blog-29%20Posts-22d3ee?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Blog" /></a>
+    <a href="https://sabghat.me/resume/"><img src="https://img.shields.io/badge/Resume-CV-4f46e5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
     <a href="https://linkedin.com/in/sabghat90"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:sabghat90@outlook.com"><img src="https://img.shields.io/badge/Email-sabghat90%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
     <a href="https://medium.com/@sabghat90"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
@@ -37,7 +39,7 @@ My focus lies in architecting high-throughput, enterprise-grade distributed soft
 - 🐧 **Linux & Desktop Apps:** Suite of native Wayland Electron desktop clients published on the Snap Store with PipeWire screen sharing
 - 🤖 **AI & Research:** LLM RAG pipelines (Google Gemini), Computer Vision / OCR, Deep Learning, Predictive ML Modeling, and Sensory Data Analytics
 - 💼 **Teaching & Mentorship:** Mentoring undergraduate engineers in Computer Science labs and software engineering principles
-- 🌐 **Live Platform:** Check out my personal architecture showcase & AI assistant at [sabghat.me](https://sabghat.me)
+- 🌐 **Live Site:** Explore my portfolio, **29-post technical blog**, certificates, and printable resume at [sabghat.me](https://sabghat.me)
 - 📫 **Contact:** Reach me directly at [`sabghat90@outlook.com`](mailto:sabghat90@outlook.com)
 
 ---
@@ -184,17 +186,16 @@ A suite of lightweight, native Wayland Electron desktop clients built on `core24
     <tr>
       <td>
         <b>🏛️ <a href="https://github.com/sabghat90/Portfolio">Portfolio &amp; Architecture Platform</a></b><br/>
-        <sub>Full-Stack Platform &amp; AI Assistant (<a href="https://sabghat.me">sabghat.me</a>)</sub>
+        <sub>.NET 10 Reference Architecture &amp; AI Assistant</sub>
       </td>
       <td>
-        Production-grade engineering platform demonstrating enterprise Clean Architecture, Domain-Driven Design (DDD), MediatR CQRS, and an embedded <b>Google Gemini RAG AI assistant</b>. 100% test coverage (124 automated tests), zero-trust security, and automated CI/CD deployment to Microsoft Azure.
+        Enterprise engineering platform demonstrating Clean Architecture, Domain-Driven Design (DDD), MediatR CQRS, and an embedded <b>Google Gemini RAG AI assistant</b> with 124 automated tests and zero-trust security. <i>(Live portfolio &amp; blog now hosted on GitHub Pages at <a href="https://sabghat.me">sabghat.me</a>.)</i>
       </td>
       <td>
         <code>.NET 10</code> <code>Blazor</code><br/>
         <code>PostgreSQL 16</code><br/>
         <code>Redis 7</code><br/>
-        <code>Gemini RAG</code><br/>
-        <code>Azure App Service</code>
+        <code>Gemini RAG</code>
       </td>
     </tr>
     <tr>
