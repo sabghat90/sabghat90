@@ -110,31 +110,60 @@ A suite of lightweight, native Wayland Electron desktop clients built on `core24
 
 ---
 
-### 🚀 Latest & Featured Projects
+### 🚀 Featured & Recent Projects
 
 <table>
   <thead>
     <tr>
-      <th width="35%">Project</th>
-      <th width="45%">Description & Highlights</th>
-      <th width="20%">Key Technologies</th>
+      <th width="32%">Project</th>
+      <th width="46%">Description &amp; Highlights</th>
+      <th width="22%">Key Technologies</th>
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>
+        <b>🚛 <a href="https://github.com/sabghat90/HVTM">HVTM</a></b><br/>
+        <sub>Heavy Vehicle Transport Management ERP</sub>
+      </td>
+      <td>
+        Multi-company UAE heavy-vehicle transport ERP modular monolith featuring Clean Architecture, CQRS, gapless document numbering, balanced double-entry GL posting, immutable movement ledgers, durable PostgreSQL idempotency, transactional outbox, TOTP MFA, and full ERP modules (LPOs, jobs, invoicing, fleet, payroll, reports).
+      </td>
+      <td>
+        <code>.NET 10</code> <code>ASP.NET Core</code><br/>
+        <code>React</code> <code>TypeScript</code><br/>
+        <code>PostgreSQL 17</code><br/>
+        <code>EF Core</code> <code>Docker</code>
+      </td>
+    </tr>
     <tr>
       <td>
         <b>🛒 <a href="https://github.com/sabghat90/POS.MultiBranch">POS.MultiBranch</a></b><br/>
         <sub>Enterprise Multi-Branch Retail &amp; POS Platform</sub>
       </td>
       <td>
-        A comprehensive enterprise multi-store retail ecosystem unifying high-throughput point-of-sale cash registers, till shift governance, cross-branch stock transfers, automated audit ledgers, and <b>cross-platform mobile portals (Android &amp; iOS)</b> for suppliers and customers with pure C# vector PDF invoice generation.
+        Enterprise multi-store retail ecosystem unifying high-throughput point-of-sale cash registers, till shift governance, cross-branch stock transfers, audit ledgers, and <b>cross-platform mobile portals (Android &amp; iOS)</b> — evolving from Clean Architecture toward microservices via YARP API Gateway and RabbitMQ.
       </td>
       <td>
         <code>.NET 10</code> <code>C# 14</code><br/>
-        <code>Avalonia UI</code><br/>
-        <code>Blazor Server</code><br/>
-        <code>CQRS / MediatR</code><br/>
+        <code>Avalonia UI</code> <code>Blazor</code><br/>
+        <code>YARP</code> <code>RabbitMQ</code><br/>
         <code>SQL Server</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>🛍️ <a href="https://github.com/sabghat90/gulrangbyz">Gulrang by Z.</a></b><br/>
+        <sub>Full-Stack E-Commerce Store &amp; Admin</sub>
+      </td>
+      <td>
+        End-to-end online storefront with owner admin dashboard, variant-level inventory management, versioned SQL migrations, multi-method checkout (COD, bank transfer, JazzCash, Easypaisa, Raast), SMTP order notifications, and an Android companion app.
+      </td>
+      <td>
+        <code>React 19</code> <code>Vite</code><br/>
+        <code>Express</code> <code>Node.js</code><br/>
+        <code>PostgreSQL 16</code><br/>
+        <code>Android</code> <code>Docker</code>
       </td>
     </tr>
     <tr>
@@ -170,6 +199,21 @@ A suite of lightweight, native Wayland Electron desktop clients built on `core24
     </tr>
     <tr>
       <td>
+        <b>📒 Pebblebook</b><br/>
+        <sub>Cross-Platform Daily Shop Ledger App</sub>
+      </td>
+      <td>
+        Offline-first Flutter &amp; Firebase mobile app (Android &amp; iOS) for shared daily ledgers between distributors and shopkeepers, featuring dual-role workflows, real-time Firestore sync, one-tap entry confirmation, daily pulse charts, and direct WhatsApp sharing.
+      </td>
+      <td>
+        <code>Flutter</code> <code>Dart</code><br/>
+        <code>Firebase Auth</code><br/>
+        <code>Cloud Firestore</code><br/>
+        <code>Android / iOS</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <b>👁️ <a href="https://github.com/sabghat90/brainrot-detector">brainrot-detector</a></b><br/>
         <sub>Computer Vision &amp; OCR Screen Reader</sub>
       </td>
@@ -183,73 +227,8 @@ A suite of lightweight, native Wayland Electron desktop clients built on `core24
         <code>NumPy</code> <code>mss</code>
       </td>
     </tr>
-    <tr>
-      <td>
-        <b>📊 <a href="https://github.com/sabghat90/ledger">ledger</a></b><br/>
-        <sub>Enterprise Financial Accounts &amp; Ledger Engine</sub>
-      </td>
-      <td>
-        A robust financial transaction and double-entry bookkeeping management system facilitating automated tracking of orders, party accounts, agents, running balances, and transactional audit trails with high data integrity.
-      </td>
-      <td>
-        <code>Python</code><br/>
-        <code>Django</code><br/>
-        <code>PostgreSQL</code><br/>
-        <code>REST APIs</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>🔒 <a href="https://github.com/sabghat90/SMS">SMS (Secure Messaging System)</a></b><br/>
-        <sub>Multi-User Cryptographic Network Application</sub>
-      </td>
-      <td>
-        Secure network messaging platform integrating end-to-end symmetric &amp; asymmetric cryptography, message integrity verification, digital signatures, and multi-user client-server communications over sockets.
-      </td>
-      <td>
-        <code>Python</code><br/>
-        <code>Cryptography</code><br/>
-        <code>Socket Networking</code><br/>
-        <code>Information Security</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>🏢 <a href="https://github.com/sabghat90/ERMS">Employee Rewards Management (ERMS)</a></b><br/>
-        <sub>Android Payroll, Attendance &amp; Incentives App</sub>
-      </td>
-      <td>
-        Android application for tracking employee attendance, calculating incentive reward points, generating monthly salary slips, managing tasks/requests, and delivering push notifications.
-      </td>
-      <td>
-        <code>Kotlin</code><br/>
-        <code>Android</code><br/>
-        <code>Firebase</code><br/>
-        <code>Hilt</code> <code>MVVM</code>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <b>📈 <a href="https://github.com/sabghat90/Score-Prediction">Score Prediction &amp; ML Models</a></b><br/>
-        <sub>Predictive Machine Learning &amp; Data Analytics</sub>
-      </td>
-      <td>
-        Supervised machine learning algorithms for academic forecasting, regression analysis, feature engineering, and exploratory data analysis with a Flask interface.
-      </td>
-      <td>
-        <code>Python</code><br/>
-        <code>Scikit-Learn</code><br/>
-        <code>Flask</code><br/>
-        <code>Pandas / NumPy</code>
-      </td>
-    </tr>
   </tbody>
 </table>
-
-#### 📂 More Public Projects
-- **[`ExtraSensory_Dataset`](https://github.com/sabghat90/ExtraSensory_Dataset)** — Machine learning research notebooks for Human Activity Recognition (HAR) and EDA on mobile sensor data (`Jupyter Notebook`).
-- **[`Hundi`](https://github.com/sabghat90/Hundi)** — Android mobile application for managing informal money transfer ledgers and remittance settlements (`Kotlin`).
-- **[`CashAndCarry`](https://github.com/sabghat90/CashAndCarry)** — Android-based retail Point of Sale (POS) and inventory checkout application (`Java`).
 
 ---
 
@@ -258,22 +237,26 @@ A suite of lightweight, native Wayland Electron desktop clients built on `core24
 #### 🚀 Languages
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
 ![Bash](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-%23005C84.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 
-#### ⚙️ Backend, Desktop & Frameworks
+#### ⚙️ Backend, Web, Mobile & Desktop Frameworks
 ![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Blazor](https://img.shields.io/badge/Blazor%20Server-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
 ![Avalonia UI](https://img.shields.io/badge/Avalonia%20UI-8B5CF6?style=for-the-badge&logo=avalonia&logoColor=white)
 ![Windows Forms](https://img.shields.io/badge/Windows%20Forms-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![React](https://img.shields.io/badge/React%2019-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![DjangoREST](https://img.shields.io/badge/DJANGO--REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 
 #### 🧠 AI, Machine Learning & Data Science
@@ -296,6 +279,7 @@ A suite of lightweight, native Wayland Electron desktop clients built on `core24
 
 #### 🛠️ Cloud, DevOps & Tools
 ![Microsoft Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
