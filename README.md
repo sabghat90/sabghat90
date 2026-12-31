@@ -93,6 +93,11 @@ A suite of lightweight, native Wayland Electron desktop clients built on `core24
       <td><a href="https://snapcraft.io/google-workspace-wayland"><img src="https://snapcraft.io/google-workspace-wayland/badge.svg" alt="google-workspace-wayland" /></a></td>
     </tr>
     <tr>
+      <td><b>📝 <a href="https://github.com/sabghat90/notion-wayland-linux">notion-wayland</a></b></td>
+      <td>Lightweight Wayland desktop client for Notion &amp; Notion Calendar.</td>
+      <td><a href="https://snapcraft.io/notion-wayland"><img src="https://snapcraft.io/notion-wayland/badge.svg" alt="notion-wayland" /></a></td>
+    </tr>
+    <tr>
       <td><b>📄 <a href="https://github.com/sabghat90/office-wayland-linux">office-wayland</a></b></td>
       <td>Unofficial Microsoft 365 (Office) desktop client for Linux on Wayland.</td>
       <td><a href="https://snapcraft.io/office-wayland"><img src="https://snapcraft.io/office-wayland/badge.svg" alt="office-wayland" /></a></td>
